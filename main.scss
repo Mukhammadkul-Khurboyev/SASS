@@ -1,0 +1,16 @@
+body {
+  background-color: darkcyan;
+}
+
+.card {
+  width: 300px;
+}
+
+.card__text {
+  color: red;
+  background-color: green;
+
+  &:hover {
+    color: white;
+  }
+}
